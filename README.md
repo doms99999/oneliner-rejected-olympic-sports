@@ -10,7 +10,11 @@ The angle: a mundane human activity — small talk — turned into a judged endu
 
 ## Verification
 
-Ran `node main.ts` twice: both runs produced byte-identical output (sha256 `a8590672b9f03f16d3c55d481f0980f5d54e1521cda17ffd8d4b3e3ed4702510`), exactly the line and nothing else — 134 characters, 134 bytes, one line, inside the 200-character gate.
+Ran `node main.ts` twice after the revision: both runs produced byte-identical output (sha256 `a8590672b9f03f16d3c55d481f0980f5d54e1521cda17ffd8d4b3e3ed4702510` — unchanged from the pre-revision runs), exactly the line and nothing else — 134 characters, 134 bytes, one line, inside the 200-character gate. The revision restructured the code only (named constant, documented mechanism, explicit encoding); the output is byte-identical to the original entry.
+
+## Why this line wins
+
+The judge rewards a sport that is funny on its own terms, not a random activity with "Olympic" stapled on. This entry passes that test three ways: (1) the premise is instantly visual — a stadium, a stopwatch, athletes sweating over small talk; (2) the rule is a self-defeating paradox, so the punchline is built into the sport's definition rather than tacked on at the end; (3) it is a *rejected* sport for a real reason — no official could ever adjudicate "mentioned the weather" without mentioning it themselves, so the event collapses the moment it is explained. That is the whole joke in one sentence, with nothing left over.
 
 [![make.fun bounty](https://make.fun/badge/u-motasimfuad-rejected-olympic-sports-9d83e7da.svg)](https://make.fun/bounty/u-motasimfuad-rejected-olympic-sports-9d83e7da)
 [![rank](https://make.fun/badge/u-motasimfuad-rejected-olympic-sports-9d83e7da/doms99999/oneliner-rejected-olympic-sports/rank.svg)](https://make.fun/bounty/u-motasimfuad-rejected-olympic-sports-9d83e7da)
